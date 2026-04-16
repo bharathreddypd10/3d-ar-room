@@ -7,6 +7,11 @@
 /[Uu]ser[Ss]ettings/
 /[Mm]emoryCaptures/
 /[Rr]ecordings/
+/[Aa]rtifacts/
+/[Aa]ssets/AssetStoreTools*
+/[Bb]ee/
+/[Gg]radle/
+/sysinfo.txt
 
 # Visual Studio / Rider
 .vs/
@@ -21,6 +26,18 @@
 *.userprefs
 *.pidb
 *.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity
+.utmp
+*.apk
+*.aab
+*.unitypackage
+/.consulo/
 
 # OS files
 .DS_Store
